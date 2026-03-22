@@ -1,4 +1,4 @@
-import 'package:currency_converter_app/converter_page.dart';
+import 'package:currency_converter_app/presentation/page/converter_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
