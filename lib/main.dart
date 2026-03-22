@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        scaffoldBackgroundColor: const Color(0xFF675AFE),
+        scaffoldBackgroundColor: Colors.blue,
         textTheme: const TextTheme(
           bodyMedium: TextStyle(
             fontSize: 18,
