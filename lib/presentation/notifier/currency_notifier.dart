@@ -1,4 +1,4 @@
-import 'package:currency_converter_app/currency_constant.dart';
+import 'package:currency_converter_app/constant/currency_constant.dart';
 import 'package:flutter/material.dart';
 
 class CurrencyNotifier extends ChangeNotifier {

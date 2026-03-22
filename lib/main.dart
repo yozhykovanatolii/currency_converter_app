@@ -1,4 +1,4 @@
-import 'package:currency_converter_app/converter_page.dart';
+import 'package:currency_converter_app/presentation/page/converter_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        scaffoldBackgroundColor: const Color(0xFF675AFE),
+        scaffoldBackgroundColor: Colors.blue,
         textTheme: const TextTheme(
           bodyMedium: TextStyle(
             fontSize: 18,

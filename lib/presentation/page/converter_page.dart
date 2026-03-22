@@ -1,4 +1,4 @@
-import 'package:currency_converter_app/currency_notifier.dart';
+import 'package:currency_converter_app/presentation/notifier/currency_notifier.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
